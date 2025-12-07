@@ -1,0 +1,138 @@
+/*External style*/
+body {
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: beige;
+    color: black;
+    line-height: 1.6;
+}
+
+/*Header*/
+.header {
+    background: #c0392b;
+    color: beige;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.subtitle {
+    font-size: 1.1rem;
+    margin-top: 10px;
+}
+
+/*Recipe sections*/
+.recipe-intro {
+    font-size: medium;
+    background: blanchedalmond;
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    padding: 40px 20px;
+}
+
+.recipe-image {
+    width: 100%;
+    max-width: 300px;
+    border-radius: 12px;
+    animation: float 3s ease-in-out infinite;
+}
+.recipe-image:hover {
+    transform: scale(1.08);
+    box-shadow: 0 15px 25px rgba(0, 0, 0, 0.3);
+}
+
+/*Floating animation*/
+@keyframes float {
+    0% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+    100% { transform: translateY(0); }
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: flex;
+    margin: 0 auto;
+}
+/*Information*/
+.recipe-info {
+    list-style: none;
+    width: auto;
+    height: auto;
+    background: beige;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+.recipe-info:hover {
+    transform: scale(1.08);
+    box-shadow: 0 15px 25px rgba(0, 0, 0, 0.3);
+}
+
+/*section headers*/
+h2 {color: red;
+    margin-top: 40px;
+    text-align: center;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.3);
+}
+
+/*Ingredients and Instructions*/
+section {
+    padding: 20px 40px;
+}
+
+ul li, ol li {
+    margin-bottom: 8px;
+}
+
+/*footer*/
+.footer {
+    background: #c0392b;
+    color: beige;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+/*MOBILE VIEW FIX - PHONES*/
+@media screen and (max-width: 600px) {
+
+    /*Make intro section stack vertically instead of side-by-side*/
+    .recipe-intro {
+        flex-direction: column;
+        text-align: center;
+        gap: 20px;
+        padding: 20px 10px;
+    }
+
+    /*Reduce image size on phones*/
+    .recipe-image {
+        max-width: 250px;
+        width: 100%;
+        margin: 0 auto;
+    }
+
+    /* Info section full width */
+    .recipe-info {
+        width: 100%;
+        max-width: 300px;
+        margin: 0 auto;
+        padding: 15px;
+    }
+
+    /* Smaller header padding */
+    .header {
+        padding: 25px 10px;
+    }
+
+    /* Reduce section padding */
+    section {
+        padding: 10px 15px;
+    }
+
+    /* Make headings lighter + centered */
+    h2 {
+        font-size: 1.2rem;
+        margin-top: 25px;
+    }
+}
